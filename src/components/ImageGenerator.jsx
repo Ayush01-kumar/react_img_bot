@@ -20,7 +20,7 @@ export default function ImageGenerator() {
 
     try {
       const response = await fetch(
-        "/hf-api/models/black-forest-labs/FLUX.1-schnell",
+        "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell",
         {
           headers: { 
             "Authorization": `Bearer ${import.meta.env.VITE_HF_TOKEN}`,
